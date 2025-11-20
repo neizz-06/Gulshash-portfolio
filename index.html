@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gulshash Portfolio</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+            background: #eef8ff;
+        }
+
+        header {
+            background: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ccc;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #00aaff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+
+        button:hover {
+            background: #0088cc;
+        }
+
+        img.avatar {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+        }
+
+        img.photo {
+            width: 250px;
+            height: 170px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 5px;
+        }
+
+        img.logo {
+            width: 60px;
+            height: 60px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+        }
+
+        /* Беттерді жасыру */
+        .page {
+            display: none;
+        }
+
+        /* Актив бет */
+        .active {
+            display: block;
+        }
+    </style>
+
+    <script>
+        function showPage(pageId) {
+            let pages = document.getElementsByClassName("page");
+
+            for (let i = 0; i < pages.length; i++) {
+                pages[i].classList.remove("active");
+            }
+
+            document.getElementById(pageId).classList.add("active");
+        }
+    </script>
+</head>
+<body>
+
+<!-- Навигация -->
+<header>
+    <img src="https://i.pinimg.com/736x/4b/d4/c5/4bd4c57e4e3f3daec606159f10d5bacb.jpg" class="logo">
+    <nav>
+        <ul>
+            <li><a href="#" onclick="showPage('home')">Home</a></li>
+            <li><a href="#" onclick="showPage('about')">About</a></li>
+            <li><a href="#" onclick="showPage('journey')">Journey</a></li>
+            <li><a href="#" onclick="showPage('creations')">Creations</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<div id="home" class="page active">
+    <h1>60 Years of Innovation and Code</h1>
+    <p>Welcome to my portfolio website.</p>
+    <button onclick="showPage('about')">Discover More</button>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="page">
+    <h1>About Me</h1>
+    <img src="https://www.w3schools.com/w3images/avatar6.png" class="avatar">
+    <p>My name is Gulshash. I graduated from MUIT University (2025–2029) and completed a Master's degree at SDU. I gained Work & Travel experience in the USA and started my career as a Software Engineer.<p>
+I specialize in Full-Stack Development, Mobile Apps, and AI solutions. I am passionate about creating impactful IT projects that help people learn, innovate, and solve real-world problems.<p>
+Over the years, I have built a successful career while continuously learning new technologies, collaborating with international teams, and contributing to projects that make a difference in education and cybersecurity.</p>
+</div>
+
+<!-- JOURNEY -->
+<div id="journey" class="page">
+    <h1>Journey</h1>
+    <ul>
+        <li>2025–2029 — MUIT University</li>
+        <li>2030–2032 — SDU Master's Degree</li>
+        <li>2033 — Work & Travel USA</li>
+        <li>2034–2067 — Software Engineer</li>
+    </ul>
+</div>
+
+<!-- CREATIONS -->
+<div id="creations" class="page">
+    <h1>Creations</h1>
+    <img src="https://i.pinimg.com/originals/d1/e8/c7/d1e8c722b7b418adc64021ccb4b5b37a.jpg" class="photo">
+    <img src="https://play-lh.googleusercontent.com/d12dtdpaAMHSSdmW1koRVjxRUt0T8JLa5o87P6mV32ygmDGF8My-u21X3l7B_73GhdlN=w832-h470" class="photo">
+
+    <p>Background music:</p>
+    <audio controls>
+    <source src="Gorillaz_-_Feel_Good_Inc_75950068.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="page">
+    <h1>Contact</h1>
+    <form>
+        <input type="text" placeholder="Your name">
+        <input type="email" placeholder="Your email">
+        <textarea rows="5" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</div>
+
+</main>
+
+</body>
+</html>
